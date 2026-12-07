@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "swing",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "python", "-m", "swing", "serve", "--port", "8000"],
+      "port": 8000
+    },
+    {
+      "name": "swing-web-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "web", "run", "dev"],
+      "port": 5173
+    }
+  ]
+}

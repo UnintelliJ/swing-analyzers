@@ -1,0 +1,20 @@
+# Local data: videos, pose tracks, database. Never commit.
+data/
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Web
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+.DS_Store
+
+# Editor
+*.code-workspace

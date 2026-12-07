@@ -1,0 +1,369 @@
+# Golf drill library.
+#
+# Which faults a drill helps with is defined on the faults (faults.py), not
+# here, so the mapping lives in one place. `setting` is range, home or anywhere.
+
+# --- setup -------------------------------------------------------------------
+
+[club_on_spine_hinge]
+name = "Club-on-spine hinge"
+summary = "Learn a proper hip hinge so your posture starts in the right place and is easier to keep."
+steps = [
+  "Hold a club vertically against your back so it touches the back of your head, between your shoulder blades and your tailbone.",
+  "Bend forward from the hips, pushing your backside back, keeping all three contact points on the club.",
+  "Stop when your hands would hang just above the knees, flex the knees slightly, and let the arms hang.",
+  "Take the club away, grip your real club, and take the same posture without it.",
+]
+feel = "Your backside moves back as your chest tips forward; the spine stays long, not rounded."
+success = "Filmed from down the line, your spine is about 35–45° forward of vertical and the club stayed touching all three points."
+equipment = ["2 clubs"]
+reps = "10 slow set-ups before every practice session"
+setting = "anywhere"
+
+[arms_hang_setup]
+name = "Let the arms hang"
+summary = "Find the right distance from the ball by letting gravity place the arms."
+steps = [
+  "Take your hip-hinged posture without a club and let both arms hang straight down, relaxed.",
+  "Bring the palms together where they hang. That's where your grip should be.",
+  "Grip a club there and set it behind the ball without reaching out or pulling the hands in.",
+]
+feel = "The arms feel heavy and relaxed, hanging under the shoulders rather than reaching."
+success = "From down the line, a line dropped from the shoulders falls around the grip end or just inside it."
+equipment = ["club"]
+reps = "5 set-ups per session"
+setting = "anywhere"
+
+# --- pivot: sway / slide / weight shift ---------------------------------------
+
+[stick_outside_trail_hip]
+name = "Stick outside the trail hip"
+summary = "A physical boundary that teaches you to turn your hips rather than slide them back."
+steps = [
+  "Push an alignment stick into the ground just outside your trail hip, angled up so it almost touches your hip at address. A chair back also works.",
+  "Make slow backswings, turning your trail hip back and around rather than sideways.",
+  "Your hip should turn away from the stick, never bump into it.",
+  "Build to half swings, then full swings, hitting balls.",
+]
+feel = "The trail hip pocket moves back behind you, and you feel pressure into the inside of the trail foot."
+success = "You reach the top without touching the stick, and face-on video shows the hips staying inside the trail foot."
+equipment = ["alignment stick or chair"]
+reps = "3 sets of 10 swings, the last set with balls"
+setting = "range"
+
+[ball_under_trail_foot]
+name = "Ball under the trail foot"
+summary = "Keeps weight on the inside of the trail foot so the backswing coils instead of drifting."
+steps = [
+  "Place a golf ball under the outside edge of your trail foot, so the foot tilts in slightly.",
+  "Make half swings, then three-quarter swings.",
+  "Feel the pressure stay on the inside half of the trail foot as you turn back.",
+]
+feel = "A loaded spring in the inside of the trail thigh at the top, not a lean onto the outside of the foot."
+success = "You can hold the top for 2 seconds without rolling onto the outside of the trail foot."
+equipment = ["golf ball"]
+reps = "2 sets of 10 swings"
+setting = "anywhere"
+
+[feet_together]
+name = "Feet-together swings"
+summary = "Narrow the base so any sway, lunge or rushed tempo throws you off balance immediately."
+steps = [
+  "Stand with your feet touching and the ball in the middle of your stance; use a mid or short iron.",
+  "Make smooth three-quarter swings at about 60% speed.",
+  "Hold your finish for 3 seconds after every shot.",
+]
+feel = "You turn around a steady centre; the swing feels slower and rounder."
+success = "You can hold every finish in balance and make solid contact for 10 balls in a row."
+equipment = ["mid iron", "balls"]
+reps = "10–20 balls"
+setting = "range"
+
+[stick_outside_lead_hip]
+name = "Stick outside the lead hip"
+summary = "Teaches the hips to rotate open through impact rather than slide past the ball."
+steps = [
+  "Push an alignment stick into the ground just outside your lead hip, a few centimetres away at address.",
+  "Swing to impact slowly. Your lead hip may just brush the stick, then must turn back and away from it.",
+  "Progress to half swings and full swings with balls.",
+]
+feel = "The lead hip pocket moves back behind you through impact while your weight goes into the lead heel."
+success = "Face-on, your belt buckle faces the target at the finish and the stick wasn't pushed over."
+equipment = ["alignment stick"]
+reps = "3 sets of 8 swings"
+setting = "range"
+
+[belt_buckle_turn]
+name = "Belt buckle to the target"
+summary = "A no-club rotation drill to feel the hips turn through the shot instead of sliding."
+steps = [
+  "Cross your arms over your chest and take your golf posture.",
+  "Turn back so your chest faces away from the target.",
+  "Shift slightly into your lead foot, then turn so your belt buckle and chest face the target.",
+  "Finish tall on your lead leg with your trail heel up.",
+]
+feel = "The lead hip turns back and up out of the way; your weight ends in the lead heel, not the toes."
+success = "You finish balanced with the belt buckle pointing at the target and the trail toe touching the ground."
+equipment = []
+reps = "20 slow rehearsals, then copy the feel with a club"
+setting = "home"
+
+[step_drill]
+name = "Step drill"
+summary = "Trains the lower body to start the downswing and move your weight toward the target."
+steps = [
+  "Set up with your feet together and the ball opposite your lead foot's eventual position.",
+  "As you swing back, step toward the target with your lead foot to a normal stance width.",
+  "Start the downswing as your lead foot lands, and swing through to a full finish.",
+]
+feel = "Your lead foot plants and the club drops behind you: the lower body leads, the arms follow."
+success = "Contact stays solid and you finish with nearly all your weight on the lead foot."
+equipment = ["mid iron", "balls"]
+reps = "10–15 balls"
+setting = "range"
+
+[hold_the_finish]
+name = "Hold the finish"
+summary = "Holding a balanced finish for 3 seconds forces a full weight shift and a rotating body."
+steps = [
+  "Hit normal shots, but commit to holding the finish still for 3 seconds after each one.",
+  "Check: weight on the lead foot, trail heel up, belt buckle and chest facing the target.",
+  "If you can't hold it, the next shot is at 70% speed until you can.",
+]
+feel = "Tall and stacked over your lead leg, like posing for a photo."
+success = "Ten finishes in a row held for 3 seconds without stepping."
+equipment = ["balls"]
+reps = "Every shot in a session"
+setting = "range"
+
+# --- head and posture ------------------------------------------------------------
+
+[shadow_head_drill]
+name = "Head shadow check"
+summary = "Use your own shadow (or a mirror) to see and limit head movement during the swing."
+steps = [
+  "Stand so the sun is behind you and your head's shadow falls near the ball, or face a mirror or window.",
+  "Mark where the shadow of your head is at address (a tee or ball works).",
+  "Make slow swings and watch the shadow: keep it within a ball's width side to side and up and down until impact.",
+]
+feel = "The body turns around your head instead of carrying it along."
+success = "The shadow stays within about a ball's width of the marker through impact in 8 of 10 swings."
+equipment = ["sunlight, mirror or window", "tee"]
+reps = "20 rehearsals, then 10 balls"
+setting = "anywhere"
+
+[look_at_back_of_ball]
+name = "Look at the back of the ball"
+summary = "Keeps the head behind the ball through impact so the upper body doesn't lunge or lift."
+steps = [
+  "Put a small mark on the back (trail side) of the ball, or pick a spot just behind it.",
+  "Keep your eyes on that spot until well after the ball has gone.",
+  "Let your head rotate up with the follow-through only after the hands pass your lead thigh.",
+]
+feel = "Your head stays back while your chest and arms swing past it."
+success = "Face-on video shows the head level with or behind its address position at impact."
+equipment = ["marker pen or tee"]
+reps = "10–20 balls"
+setting = "range"
+
+[mirror_posture_rehearsal]
+name = "Posture rehearsal on a line"
+summary = "Rehearse the swing with your head and hips against fixed lines to feel the posture stay."
+steps = [
+  "Stand side-on to a mirror, door frame or window and take your golf posture.",
+  "Mark or note where your head and backside line up at address.",
+  "Rehearse slowly to the top, back down to impact and into the release, keeping the head at the same height and the backside on its line.",
+  "Repeat with eyes closed, then check in the mirror at impact.",
+]
+feel = "Your chest stays down over the ball through impact; you only stand up in the follow-through."
+success = "At your impact pose, head height and hip line match the address marks."
+equipment = ["mirror or door frame"]
+reps = "15 slow rehearsals"
+setting = "home"
+
+[butt_to_wall]
+name = "Butt-to-wall drill"
+summary = "The classic fix for early extension: keep your hips back so the arms have room to swing."
+steps = [
+  "Set up with your backside lightly touching a wall, without a club, arms crossed or in a mock grip.",
+  "Turn back: your trail glute stays on the wall and the lead glute comes off it slightly.",
+  "Turn through: the lead glute moves back to touch the wall at impact as the trail glute comes off it.",
+  "Do it slowly, then at swing speed, then copy the feel on the range.",
+]
+feel = "Through impact your lead hip moves back toward the wall, not toward the ball."
+success = "Down the line, your hips at impact are on or behind their address position."
+equipment = ["wall"]
+reps = "3 sets of 10 rehearsals"
+setting = "home"
+
+[chair_drill]
+name = "Chair behind the hips"
+summary = "The range version of the wall drill: a chair or bag behind you to keep the hips back."
+steps = [
+  "Place a chair, bag or alignment stick behind you so it just touches your backside at address.",
+  "Hit half shots, keeping contact with it through the backswing and getting the lead glute back to it at impact.",
+  "Build to full swings once half shots stay in contact.",
+]
+feel = "You keep sitting into the chair through the ball instead of standing up off it."
+success = "You don't lose contact with the chair before impact, and contact moves toward the centre of the face."
+equipment = ["chair or golf bag"]
+reps = "15–20 balls"
+setting = "range"
+
+# --- arms and club ------------------------------------------------------------------
+
+[three_quarter_hold]
+name = "Three-quarter backswing hold"
+summary = "Find the length of backswing you can make with the lead arm still extended."
+steps = [
+  "Swing back only until your lead arm is about parallel to the ground or just past it, keeping it extended.",
+  "Hold for a second and check the lead arm in a mirror or on video.",
+  "Hit balls from this shorter backswing. It's usually longer than it feels.",
+]
+feel = "Width: your hands feel far from your head at the top."
+success = "Face-on, the lead elbow is about 160° or straighter at the top and the ball still goes nearly full distance."
+equipment = ["mid iron", "balls"]
+reps = "15 balls"
+setting = "range"
+
+[wide_takeaway]
+name = "Wide takeaway"
+summary = "Start the swing wide so the arm structure is set before the top."
+steps = [
+  "Place a ball or tee about 30 cm behind the club head, on the target line.",
+  "Start the backswing by pushing the club back low and slow so it rolls the ball away.",
+  "Let the chest turn carry the arms; don't lift the club with the hands.",
+]
+feel = "The club, hands and chest all start back together, like one piece."
+success = "The ball rolls straight back and your lead arm stays extended past hip height."
+equipment = ["ball or tee"]
+reps = "20 takeaways, then 10 balls"
+setting = "anywhere"
+
+[headcover_outside_ball]
+name = "Headcover outside the ball"
+summary = "A gentle obstacle that punishes an outside-in path and rewards swinging from the inside."
+steps = [
+  "Place a headcover on the far side of the ball (away from you), about 10 cm beyond it and 10–15 cm back toward your trail foot. An over-the-top downswing comes from exactly there.",
+  "Hit easy shots without touching the headcover.",
+  "As you get comfortable, move it slightly closer to the ball's path.",
+]
+feel = "The club approaches from behind you and swings out toward right field (for a right-handed golfer)."
+success = "You miss the headcover and the ball starts on or right of the target line (left of it for left-handers)."
+equipment = ["headcover", "balls"]
+reps = "20 balls"
+setting = "range"
+
+[trail_elbow_pump]
+name = "Trail elbow pump"
+summary = "Rehearse the transition so the trail elbow drops in front of the hip instead of the shoulders spinning out."
+steps = [
+  "Swing to the top and stop.",
+  "Pump down to where your hands reach hip height, feeling the trail elbow drop in front of the trail hip.",
+  "Go back to the top, pump again, then swing through and hit the ball.",
+]
+feel = "Your back stays facing the target a moment longer while the arms drop."
+success = "Down the line, at P6 the hands are on or inside their P2 position (the hand checkpoint guide)."
+equipment = ["mid iron", "balls"]
+reps = "10 balls"
+setting = "range"
+
+[closed_stance_drill]
+name = "Closed-stance swings"
+summary = "Exaggerate an inside path by dropping the trail foot back."
+steps = [
+  "Set up normally, then pull your trail foot back about a shoe length.",
+  "Keep your shoulders square to the target line rather than matching your feet.",
+  "Hit half and three-quarter shots, swinging along your feet line.",
+]
+feel = "The club swings out to the right of the target through impact (left for left-handers)."
+success = "The ball starts right of target with a slight draw (mirror for left-handers) instead of a pull or slice."
+equipment = ["mid iron", "balls"]
+reps = "15 balls, then 5 with a normal stance"
+setting = "range"
+
+[trail_shoulder_tilt]
+name = "Trail shoulder down"
+summary = "Feel the side tilt good players have at impact: trail shoulder lower, head behind the ball."
+steps = [
+  "Take your stance and slide your trail hand down your trail thigh a few centimetres to set some tilt at address.",
+  "Rehearse to impact: the trail shoulder works down and under, the head stays back.",
+  "Hold your impact pose and check it face-on in a mirror, then hit half shots copying it.",
+]
+feel = "Your trail side feels short and your lead side long at impact."
+success = "Face-on, your spine tilts away from the target at impact and the trail shoulder is clearly lower."
+equipment = ["mirror"]
+reps = "10 rehearsals, then 10 balls"
+setting = "anywhere"
+
+[impact_bag]
+name = "Impact bag"
+summary = "Learn the impact position: hands ahead, lead wrist flat, body turning."
+steps = [
+  "Place an impact bag (or an old pillow in a bag) where the ball would be.",
+  "Make slow half swings into it, stopping at contact.",
+  "Check: hands ahead of the club head, lead wrist flat, hips turned open, weight on the lead foot.",
+]
+feel = "You compress the bag with the hands leading and the club head trailing."
+success = "At each stop, the shaft leans toward the target and your lead wrist is flat or slightly bowed."
+equipment = ["impact bag or pillow in a bag"]
+reps = "20 strikes"
+setting = "home"
+
+[hold_angle_half_swings]
+name = "Hands-ahead half swings"
+summary = "Short swings with the hands leading through the ball to stop the flip."
+steps = [
+  "Take a mid iron and make swings from hip height to hip height.",
+  "Keep the hands ahead of the club head until after the ball, with the chest turning through.",
+  "Finish with the shaft pointing up at hip height and the club face looking at the sky or slightly toward you.",
+]
+feel = "The ball comes off low and solid, as if you're trapping it against the ground."
+success = "A divot that starts after the ball, and low, solid flights."
+equipment = ["mid iron", "balls"]
+reps = "20 balls"
+setting = "range"
+
+[towel_behind_ball]
+name = "Towel behind the ball"
+summary = "Gives instant feedback on where the bottom of your swing is."
+steps = [
+  "Lay a towel flat about 10–15 cm behind the ball (a headcover works too).",
+  "Hit the ball without touching the towel.",
+  "If you clip it, shorten the swing and focus on shifting into the lead side before the arms swing down.",
+]
+feel = "Ball first, then turf: the low point is in front of the ball."
+success = "Ten shots in a row without touching the towel, with divots starting at or after the ball."
+equipment = ["towel", "balls"]
+reps = "20 balls"
+setting = "range"
+
+# --- tempo -----------------------------------------------------------------------
+
+[tempo_count]
+name = "Count your tempo"
+summary = "Use a count (or a metronome) to settle into a steady roughly 3:1 rhythm."
+steps = [
+  "Say 'one-two-three' on the way back and 'four' at impact. Or use a metronome app: three beats back, one beat down.",
+  "Make practice swings to the count, then hit balls keeping the same count.",
+  "Speed the count up or slow it down, but keep the 3-to-1 pattern.",
+]
+feel = "An unhurried backswing and a downswing that happens on its own."
+success = "Measured tempo ratio between 2.7 and 3.3 on your next filmed swings."
+equipment = ["metronome app (optional)"]
+reps = "20 swings"
+setting = "anywhere"
+
+[pause_at_top]
+name = "Pause at the top"
+summary = "Stop briefly at the top to complete the backswing and remove a rushed transition."
+steps = [
+  "Swing to the top and pause for a full second.",
+  "Start down with the lower body, then let the arms follow.",
+  "Hit balls this way, then shorten the pause until it's just a feeling.",
+]
+feel = "A full, completed backswing before anything starts down."
+success = "Contact stays solid even with the pause, which shows the downswing isn't relying on a rush."
+equipment = ["mid iron", "balls"]
+reps = "15 balls"
+setting = "range"

@@ -1,0 +1,48 @@
+[project]
+name = "swing-analyzers"
+version = "0.1.0"
+description = "Local swing analysis: pose, phases, metrics, history, coaching."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart>=0.0.9",
+    "numpy>=1.26",
+    "opencv-python>=4.10",
+    "mediapipe>=0.10.14",
+    "imageio-ffmpeg>=0.5",
+    "anthropic>=2.11.0",
+    "pillow>=13.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.2",
+    "pytest>=8",
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+swing = "swing.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["swing"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "C4", "SIM", "RUF"]
+# ×, –, ° and friends are deliberate in user-facing text.
+ignore = ["RUF001", "RUF002", "RUF003"]
