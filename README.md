@@ -4,6 +4,10 @@
 
 Turn a phone video of a golf swing into swing phases, measurements, a fault diagnosis and a practice plan, all on your own computer. MediaPipe tracks the body, a rule-based coach flags faults offline, and Claude reads the measurements and annotated key frames to write a structured coaching report that the app renders like its own findings.
 
+![One 7-iron swing in slow motion with the tracked skeleton and hand path, the ten swing positions lighting up in turn, and the main fault, over the top, appearing at delivery](docs/images/swing-overlay.gif)
+
+One swing, rendered from the app's own pose overlay, with its main finding alongside. The app's screens are below.
+
 ![A down-the-line 7 iron at the top of the backswing, with the pose skeleton, phase timeline and Claude's coaching report](docs/images/swing-page.png)
 
 ## What it does
